@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gamebook — Teams</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,600;6..72,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#" aria-label="Gamebook home">
+          <svg
+            class="brand-mark"
+            viewBox="0 0 32 32"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <path
+              d="M4 22V12l12-7 12 7v10"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M8 22v-6h16v6"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M4 22h24"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linecap="round"
+            />
+            <circle cx="16" cy="14" r="2.25" fill="currentColor" />
+          </svg>
+          <span>Gamebook</span>
+        </a>
+
+        <nav class="primary-nav" aria-label="Primary">
+          <a href="#">My Games</a>
+          <a href="#">Friends</a>
+          <a href="#">Stats</a>
+          <a href="#" class="is-active" aria-current="page">Teams</a>
+          <a href="#">Parks</a>
+        </nav>
+
+        <button class="avatar" type="button" aria-label="Account menu">
+          <img
+            src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=96&h=96&fit=crop&crop=faces"
+            alt=""
+            width="36"
+            height="36"
+          />
+        </button>
+      </div>
+    </header>
+
+    <main class="page">
+      <div class="page-inner">
+        <div class="view-toggle" role="tablist" aria-label="Collection view">
+          <button
+            type="button"
+            role="tab"
+            class="is-active"
+            aria-selected="true"
+            id="tab-teams"
+          >
+            Teams
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected="false"
+            id="tab-ballparks"
+          >
+            Ballparks
+          </button>
+        </div>
+
+        <section class="collection-hero" aria-labelledby="collection-title">
+          <div class="collection-copy">
+            <p class="eyebrow">Collection</p>
+            <h1 id="collection-title">Teams</h1>
+            <p class="collection-meta">
+              <span id="watched-count">9</span> of 30 teams watched
+            </p>
+          </div>
+          <div class="collection-progress">
+            <p class="progress-label">
+              <span id="progress-pct">30</span>% Complete
+            </p>
+            <div
+              class="progress-track"
+              role="progressbar"
+              aria-valuemin="0"
+              aria-valuemax="100"
+              aria-valuenow="30"
+              aria-label="Teams watched"
+            >
+              <div class="progress-fill" style="--progress: 30%"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="divisions" aria-label="MLB divisions">
+          <!-- AL East -->
+          <article class="division-card">
+            <h2>AL East</h2>
+            <ul class="team-list">
+              <li class="team is-watched">
+                <span class="badge" style="--team: #df4601">BAL</span>
+                <div class="team-info">
+                  <span class="team-name">Orioles</span>
+                  <span class="team-detail">First: Apr 3, 2026</span>
+                </div>
+                <span class="team-count"><strong>1</strong> games</span>
+              </li>
+              <li class="team">
+                <span class="badge" style="--team: #bd3039">BOS</span>
+                <div class="team-info">
+                  <span class="team-name">Red Sox</span>
+                </div>
+              </li>
+              <li class="team is-watched">
+                <span class="badge" style="--team: #0c2340">NYY</span>
+                <div class="team-info">
+                  <span class="team-name">Yankees</span>
+                  <span class="team-detail">First: Apr 12, 2026</span>
+                </div>
+                <span class="team-count"><strong>1</strong> games</span>
+              </li>
+              <li class="team">
+                <span class="badge" style="--team: #092c5c">TB</span>
+                <div class="team-info">
+                  <span class="team-name">Rays</span>
+                </div>
+              </li>
+              <li class="team">
+                <span class="badge" style="--team: #134a8e">TOR</span>
+                <div class="team-info">
+                  <span class="team-name">Blue Jays</span>
+                </div>
+              </li>
+            </ul>
+          </article>
+
+          <!-- AL Central -->
+          <article class="division-card">
+            <h2>AL Central</h2>
+            <ul class="team-list">
+              <li class="team">
+                <span class="badge" style="--team: #27251f">CWS</span>
+                <div class="team-info">
+                  <span class="team-name">White Sox</span>
+                </div>
+              </li>
+              <li class="team">
+                <span class="badge" style="--team: #e31937">CLE</span>
+                <div class="team-info">
+                  <span class="team-name">Guardians</span>
+                </div>
+              </li>
+              <li class="team">
+                <span class="badge" style="--team: #0c2340">DET</span>
+                <div class="team-info">
+                  <span class="team-name">Tigers</span>
+                </div>
+              </li>
+              <li class="team">
+                <span class="badge" style="--team: #004687">KC</span>
+                <div class="team-info">
+                  <span class="team-name">Royals</span>
+                </div>
+              </li>
+              <li class="team is-watched">
+                <span class="badge" style="--team: #002b5c">MIN</span>
+                <div class="team-info">
+                  <span class="team-name">Twins</span>
+                  <span class="team-detail">First: May 18, 2026</span>
+                </div>
+                <span class="team-count"><strong>2</strong> games</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- AL West -->
+          <article class="division-card">
+            <h2>AL West</h2>
+            <ul class="team-list">
+              <li class="team is-watched">
+                <span class="badge" style="--team: #eb6e1f">HOU</span>
+                <div class="team-info">
+                  <span class="team-name">Astros</span>
+                  <span class="team-detail">First: May 2, 2026</span>
+                </div>
+                <span class="team-count"><strong>1</strong> games</span>
+              </li>
+              <li class="team">
+                <span class="badge" style="--team: #ba0021">LAA</span>
+                <div class="team-info">
+                  <span class="team-name">Angels</span>
+                </div>
+              </li>
+              <li class="team is-watched">
+                <span class="badge" style="--team: #003831">ATH</span>
+                <div class="team-info">
+                  <span class="team-name">Athletics</span>
+                  <span class="team-detail">First: Apr 18, 2026</span>
+                </div>
+                <span class="team-count"><strong>3</strong> games</span>
+              </li>
+              <li class="team is-watched">
+                <span class="badge" style="--team: #0c2c56">SEA</span>
+                <div class="team-info">
+                  <span class="team-name">Mariners</span>
+                  <span class="team-detail">First: Mar 27, 2026</span>
+                </div>
+                <span class="team-count"><strong>7</strong> games</span>
+              </li>
+              <li class="team">
+                <span class="badge" style="--team: #003278">TEX</span>
+                <div class="team-info">
+                  <span class="team-name">Rangers</span>
+                </div>
+              </li>
+            </ul>
+          </article>
+
+          <!-- NL East -->
+          <article class="division-card">
+            <h2>NL East</h2>
+            <ul class="team-list">
+              <li class="team">
+                <span class="badge" style="--team: #ce1141">ATL</span>
+                <div class="team-info">
+                  <span class="team-name">Braves</span>
+                </div>
+              </li>
+              <li class="team">
+                <span class="badge" style="--team: #00a3e0">MIA</span>
+                <div class="team-info">
+                  <span class="team-name">Marlins</span>
+                </div>
+              </li>
+              <li class="team">
+                <span class="badge" style="--team: #ff5910">NYM</span>
+                <div class="team-info">
+                  <span class="team-name">Mets</span>
+                </div>
+              </li>
+              <li class="team is-watched">
+                <span class="badge" style="--team: #e81828">PHI</span>
+                <div class="team-info">
+                  <span class="team-name">Phillies</span>
+                  <span class="team-detail">First: Jun 14, 2026</span>
+                </div>
+                <span class="team-count"><strong>1</strong> games</span>
+              </li>
+              <li class="team">
+                <span class="badge" style="--team: #ab0003">WSH</span>
+                <div class="team-info">
+                  <span class="team-name">Nationals</span>
+                </div>
+              </li>
+            </ul>
+          </article>
+
+          <!-- NL Central -->
+          <article class="division-card">
+            <h2>NL Central</h2>
+            <ul class="team-list">
+              <li class="team is-watched">
+                <span class="badge" style="--team: #0e3386">CHC</span>
+                <div class="team-info">
+                  <span class="team-name">Cubs</span>
+                  <span class="team-detail">First: Apr 28, 2026</span>
+                </div>
+                <span class="team-count"><strong>2</strong> games</span>
+              </li>
+              <li class="team">
+                <span class="badge" style="--team: #c6011f">CIN</span>
+                <div class="team-info">
+                  <span class="team-name">Reds</span>
+                </div>
+              </li>
+              <li class="team">
+                <span class="badge" style="--team: #12284b">MIL</span>
+                <div class="team-info">
+                  <span class="team-name">Brewers</span>
+                </div>
+              </li>
+              <li class="team">
+                <span class="badge" style="--team: #27251f">PIT</span>
+                <div class="team-info">
+                  <span class="team-name">Pirates</span>
+                </div>
+              </li>
+              <li class="team">
+                <span class="badge" style="--team: #c41e3a">STL</span>
+                <div class="team-info">
+                  <span class="team-name">Cardinals</span>
+                </div>
+              </li>
+            </ul>
+          </article>
+
+          <!-- NL West -->
+          <article class="division-card">
+            <h2>NL West</h2>
+            <ul class="team-list">
+              <li class="team is-watched">
+                <span class="badge" style="--team: #a71930">AZ</span>
+                <div class="team-info">
+                  <span class="team-name">Diamondbacks</span>
+                  <span class="team-detail">First: Jun 1, 2026</span>
+                </div>
+                <span class="team-count"><strong>1</strong> games</span>
+              </li>
+              <li class="team">
+                <span class="badge" style="--team: #33006f">COL</span>
+                <div class="team-info">
+                  <span class="team-name">Rockies</span>
+                </div>
+              </li>
+              <li class="team">
+                <span class="badge" style="--team: #005a9c">LAD</span>
+                <div class="team-info">
+                  <span class="team-name">Dodgers</span>
+                </div>
+              </li>
+              <li class="team">
+                <span class="badge" style="--team: #2f241d">SD</span>
+                <div class="team-info">
+                  <span class="team-name">Padres</span>
+                </div>
+              </li>
+              <li class="team">
+                <span class="badge" style="--team: #fd5a1e">SF</span>
+                <div class="team-info">
+                  <span class="team-name">Giants</span>
+                </div>
+              </li>
+            </ul>
+          </article>
+        </section>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
